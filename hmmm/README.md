@@ -35,3 +35,5 @@ Run `/reload`, then type `/hmmm` in Pi. A project-local template also works in a
 - It is opt-in and applies once. It does not edit files or act on the text it rewrites.
 
 [See a before and after](examples/before-after.md). Style reference: [British Dyslexia Association Dyslexia Style Guide](https://cdn.bdadyslexia.org.uk/uploads/documents/Advice/style-guide/BDA-Style-Guide-2023.pdf?v=1680514568).
+
+The one-paragraph prompt is inspired by [pstack's `/bro`](https://github.com/cursor/plugins/blob/main/pstack/skills/bro/SKILL.md). `/hmmm` is a separate skill with a dyslexia-friendly rewrite goal.
