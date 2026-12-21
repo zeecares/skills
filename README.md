@@ -7,6 +7,7 @@ Agent skills by Ziyi Wang. One folder per skill. Each has a `SKILL.md` in the Ag
 | [trad-tune-playalong](trad-tune-playalong/) | Turn sheet music into a play-along page: chords, audio, and printable PDFs. Irish trad specifics live in its `trad/` folder. |
 | [verification-skill-builder](verification-skill-builder/) | Study a repo and write a project-local skill that teaches agents to prove the app works by driving it. |
 | [comment-audit](comment-audit/) | Audit comments in a repo or diff: delete the ones the code already says, flag the ones that hide a workaround so you fix the cause. Audit only until you say apply. |
+| [hmmm](hmmm/) | Rewrite the last answer or supplied text in a dyslexia-friendly style. Run it only when asked. |
 
 ## Install
 
@@ -29,6 +30,8 @@ mkdir -p .claude/skills && cp -r verification-skill-builder .claude/skills/
 # comment-audit
 mkdir -p .claude/skills && cp -r comment-audit .claude/skills/
 ```
+
+For the explicit `/hmmm` command, see the [hmmm install guide](hmmm/#install-and-run).
 
 Swap `.claude` for `.cursor` or your agent's folder. Restart the agent or start a new session, then ask for the task (for example "build a verification skill for this repo") and the skill loads when its description matches.
 
